@@ -1,0 +1,11 @@
+{
+  "what": "A polyphonic harpsichord for VIBE FM: 16 Karplus-Strong voices, two detuned eight-foot choirs, 32 registrations in CLEAN and FX banks, a colour rack and a looping Dido snippet. No samples or impulse responses.",
+  "author": "Kester Simm",
+  "kinds": [
+    "synth"
+  ],
+  "cheat": "https://github.com/kesi03/bar-rock/blob/main/bar-rock.cheat.html",
+  "image": "docs/card.png",
+  "color": "#E8563F",
+  "sounds": "none - all synthesised by 16 Karplus-Strong voices; the Dido demo is a MIDI file, not a bundled recording"
+}

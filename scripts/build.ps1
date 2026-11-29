@@ -27,6 +27,8 @@ $env:ZIG = $zig
 Push-Location (Join-Path $root 'sdk')
 try {
   sh tools/build.sh ../firmware/bar-rock
+  python3 scripts/package.py
+  if ($LASTEXITCODE -ne 0) { throw "licence packaging failed" }
   if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 } finally {
   Pop-Location
